@@ -5,3 +5,6 @@ Welcome to the NEFSC-illex_indicator_viewer wiki!
 
 ## About
 - The Squid Squad generated a site to catalogue weekly observations for oceanographic and fishing conditions for the fishing season of 2022. 
+
+## Viewer
+
