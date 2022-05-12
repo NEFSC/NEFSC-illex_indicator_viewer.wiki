@@ -1,0 +1,1 @@
+<img src="https://github.com/khyde/SquidSquad/blob/main/images/SquidSquadV1.png?raw=true" alt="graphical logo" width=100 height=100 align="right">
