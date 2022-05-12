@@ -8,3 +8,4 @@ Welcome to the NEFSC-illex_indicator_viewer wiki!
 
 ## Viewer
 
+[Click Here!](https://khyde.github.io/SquidSquad/view_weekly_indicators.html)
